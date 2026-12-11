@@ -1,10 +1,16 @@
 :root {
 
-    --ff-primary: "Times New Roman", sans-serif;
+    --ff-primary: "Inria Serif", "Times New Roman", sans-serif;
 
     --ff-heading: var(--ff-primary);
     --ff-body: var(--ff-primary);
 
+    --clr-primary-200: #FFEFEF;
+    --clr-primary-200: ;
+
+    --clr-neutral-100: #fff;
+    --clr-neutral-900: #000;
+    
     --fw-regular: 400;
     --fw-semi-bold: 500;
     --fw-bold: 700;
@@ -239,9 +245,8 @@ svg {
 }
 
 /* */
-.footer {
+footer {
     border: 2px solid black;
-    background-color: black;
     height: 100px;
     width: auto;
 }
@@ -258,6 +263,7 @@ svg {
 
 .body {
     font-size: var(--fs-body);
+    font-family: var(--ff-body);
 }
 
 .primary-heading {
@@ -268,8 +274,13 @@ svg {
     font-size: var(--fs-secondary-heading);
 }
 
-.nav {
+nav {
     font-size: var(--fs-nav);
+    background-color: var(--clr-primary-200);
+}
+
+footer {
+    background-color: var(--clr-primary-200);
 }
 
 .button {
